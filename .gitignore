@@ -1,0 +1,38 @@
+# Local Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local configuration and generated outputs
+.env
+.env.*
+!.env.example
+.envrc
+reports/*
+!reports/.gitkeep
+data/generated/*
+!data/generated/.gitkeep
+
+# Test and tooling caches
+.pytest_cache/
+.coverage
+.ruff_cache/
+.mypy_cache/
+.streamlit/secrets.toml
+
+# Operating-system artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local database and temporary files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.temp
